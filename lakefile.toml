@@ -1,0 +1,9 @@
+name = "SWordProblem"
+version = "0.1.0"
+defaultTargets = ["SWordProblem"]
+
+[[lean_lib]]
+name = "SC"
+
+[[lean_lib]]
+name = "SWordProblem"
